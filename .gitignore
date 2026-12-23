@@ -1,0 +1,5 @@
+# Built releases - distributed binaries, not source
+releases/
+
+# Local build output (produced by build.bat)
+GGuard.exe
