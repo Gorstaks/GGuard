@@ -34,6 +34,9 @@ using System.Security.Cryptography;
 using System.Security.Principal;
 using System.Text;
 
+[assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
+[assembly: System.Reflection.AssemblyVersion("0.0.2.0")]
+
 internal static class GGuard
 {
     private const string InstallDir  = @"C:\ProgramData\GGuard";
@@ -68,7 +71,6 @@ internal static class GGuard
 
     private static int Main(string[] args)
     {
-        try { ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12; } catch { }
 
         if (HasArg(args, "--run"))
         {
